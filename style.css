@@ -1,0 +1,87 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f5f5f5;
+}
+
+header {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.search-box {
+    margin-top: 10px;
+}
+
+#search-input {
+    padding: 8px;
+    width: 250px;
+}
+
+#clear-search {
+    padding: 8px;
+    cursor: pointer;
+}
+
+.controls {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    background: white;
+}
+
+button {
+    padding: 8px 12px;
+    margin: 5px;
+    border: none;
+    background: #eee;
+    cursor: pointer;
+}
+
+button.active {
+    background: #222;
+    color: white;
+}
+
+#recipe-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.recipe-card {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.favorite {
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.favorite.active {
+    color: red;
+}
+
+.steps-container,
+.ingredients-container {
+    display: none;
+    margin-top: 10px;
+}
+
+.visible {
+    display: block;
+}
+
+.step {
+    margin-left: 10px;
+}
+
+#recipe-counter {
+    padding: 10px 20px;
+    font-weight: bold;
+}
